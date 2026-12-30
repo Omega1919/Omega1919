@@ -1,8 +1,17 @@
 # Hey, I'm OMEGA 👋
 
-**Independent Software Builder · Oyo State, Nigeria**
+**Aleshinloye Taofeek Olaitan**  
+**Software Developer · Ido, Oyo State, Nigeria**
 
-I build practical software, explore ideas, and learn by turning concepts into working applications. I enjoy figuring things out, experimenting, debugging, and improving what I build.
+I build software that solves real problems.
+
+## About Me
+
+I'm a self-taught software developer from Nigeria. My journey started in 2024, when I began learning HTML, CSS, and JavaScript using my phone. I kept learning by experimenting, building projects, reading documentation, and figuring things out one problem at a time.
+
+Today, I focus on building practical applications and exploring how software, automation, and AI can make everyday work easier. I enjoy taking an idea, breaking it into manageable pieces, and turning it into something people can actually use.
+
+I learn by building: testing real behaviour, debugging issues, improving the architecture, and refining the user experience. I'm especially interested in full-stack development, AI-assisted engineering, backend systems, and cloud-based applications.
 
 ---
 
@@ -45,24 +54,24 @@ I build practical software, explore ideas, and learn by turning concepts into wo
 
 ---
 
-## ⚙️ Development Workflow
+## ⚙️ How I Work
 
-1. **Explore** — understand the problem and break the idea into manageable parts.
-2. **Plan** — map out the interface, data flow, and implementation approach.
-3. **Build** — develop in small, focused steps.
-4. **Test & debug** — run the app, inspect behaviour, trace errors, and fix issues.
-5. **Improve & ship** — refine the experience, use Git for version control, and deploy when ready.
+1. **Understand** — identify the real problem and what a useful solution needs to do.
+2. **Plan** — break the idea into manageable components and define how they fit together.
+3. **Build** — implement in focused steps, using documentation and the right tools.
+4. **Test & debug** — verify actual behaviour, trace issues, and fix the underlying causes.
+5. **Refine** — improve reliability, usability, performance, and maintainability.
 
-I use a mix of code, command-line tools, documentation, and AI assistants in my development process.
+I use code, command-line tools, documentation, and AI-assisted development as part of my workflow. AI helps me move faster, but I care about understanding, testing, and validating what gets built.
 
 ---
 
 ## 🌱 Currently Exploring
 
-- Full-stack application development
-- AI-assisted development tools and agent workflows
-- Backend architecture and data modelling
-- Cloud deployment and application performance
+- Full-stack application and backend engineering
+- AI-assisted development and agent workflows
+- Application security and automated security testing
+- Cloud architecture, deployment, and performance
 
 ---
 
