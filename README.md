@@ -69,7 +69,7 @@ I use a mix of code, command-line tools, documentation, and AI assistants in my 
 ## 🤝 Connect
 
 - **GitHub:** [@Omega1919](https://github.com/Omega1919)
-- **Portfolio:** Coming soon
+- **Portfolio:** [OMEGA — Personal Portfolio](https://omega-portfolio.ascend1.workers.dev/)
 
 ---
 
