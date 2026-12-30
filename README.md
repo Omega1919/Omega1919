@@ -1,7 +1,7 @@
 # Hey, I'm OMEGA 👋
 
 **Aleshinloye Taofeek Olaitan**  
-**Software Developer · Ido, Oyo State, Nigeria**
+**Software Developer · Ibadan, Oyo State, Nigeria**
 
 I build software that solves real problems.
 
